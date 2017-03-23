@@ -1,5 +1,5 @@
 
-Inventory is made with [Android Studio](https://developer.android.com/studio/index.html).  In order for you to make Inventory using Android Studio there are two things to do: one thing can be done before cloning Inventory while one must be done after cloning.
+Inventory is made with [Android Studio](https://developer.android.com/studio/index.html).  In order for you to make Inventory using Android Studio there are three things to do: one thing can be done before cloning Inventory while two must be done after cloning.
 
 # Before Cloning: Install SDK Components
 If Android Studio doesn't already have the required SDK components then they must be installed.  The required SDK components are
@@ -12,7 +12,8 @@ If Android Studio doesn't already have the required SDK components then they mus
     - Android SDK Build-Tools
         - 22.0.1
 
-# After Cloning: `sdk.dir`
+# After Cloning
+## `sdk.dir`
 If Android Studio doesn't do it for you then create a text file called `local.properties` and put it in the Inventory Android project's root directory.  Inside `local.properties` add a line similar to this one:
 
 > sdk.dir = /Users/peterrosario/Library/Android/sdk/
@@ -20,3 +21,6 @@ If Android Studio doesn't do it for you then create a text file called `local.pr
 This line works for me because my username is `peterrosario` and I am using macOS.  You will likely need a different line since your username is probably not the same as mine and you may not be using macOS.
 
 There is an entry for this file in Inventory's `.gitignore` file.
+
+## Instant Run
+Inventory uses an older version of the Gradle plugin that doesn't support Instant Run.  If you are experiencing problems and have Instant Run enabled then load Inventory and disable Instant Run ("Android Studio" | "Preferences..." | "Build, Execution, Deployment" | "Instant Run").
