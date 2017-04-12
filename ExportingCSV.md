@@ -1,6 +1,5 @@
 
 Inventory's export to `.csv` feature produces a file similar to the following:
-<br clear="right" />
 
     box_id,seed_id,inventory_date,inventory_person,weight_gram
     A,23,2017-04-12-01-30-09,Peter_Rosario,null
